@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>EMS Home</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Employee Management System</h1>
+    <p>Welcome, <%= username %></p>
+
+    <a href="/add" class="btn">Add Employee</a>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Position</th>
+          <th>Department</th>
+          <th>Salary</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody>
+        <% if (employees.length === 0) { %>
+          <tr>
+            <td colspan="5">No employees found</td>
+          </tr>
+        <% } %>
+
+        <% employees.forEach(employee => { %>
+          <tr>
+            <td><%= employee.name %></td>
+            <td><%= employee.position %></td>
+            <td><%= employee.department %></td>
+            <td><%= employee.salary %></td>
+            <td>
+              <a href="/edit/<%= employee.id %>" class="btn edit">Edit</a>
+              <form action="/delete/<%= employee.id %>" method="POST" style="display:inline;">
+                <button type="submit" class="btn delete">Delete</button>
+              </form>
+            </td>
+          </tr>
+        <% }) %>
+      </tbody>
+    </table>
+  </div>
+</body>
+</html>

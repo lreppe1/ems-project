@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Add Employee</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Add Employee</h1>
+
+    <form action="/add" method="POST">
+      <input type="text" name="name" placeholder="Employee Name" required />
+      <input type="text" name="position" placeholder="Position" required />
+      <input type="text" name="department" placeholder="Department" required />
+      <input type="number" name="salary" placeholder="Salary" required />
+      <button type="submit" class="btn">Save Employee</button>
+    </form>
+
+    <a href="/" class="btn back">Back</a>
+  </div>
+</body>
+</html>

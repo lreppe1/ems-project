@@ -1,0 +1,20 @@
+{
+  "name": "ems-project",
+  "version": "1.0.0",
+  "description": "Employee Management System",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "cy:open": "cypress open"
+  },
+  "dependencies": {
+    "cookie-parser": "^1.4.7",
+    "ejs": "^3.1.10",
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "cypress": "^14.0.0",
+    "nodemon": "^3.1.0"
+  }
+}
